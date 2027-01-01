@@ -1,32 +1,46 @@
+<p align="center"><a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_Living_NPC"><img src=".github/img/portada.ru.jpg" alt="Living NPC Split. Две семьи. Один экран." width="100%"></a></p>
+
+<p align="center">
+  <a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_Living_NPC/archive/refs/heads/main.zip"><img src=".github/img/b-zip.ru.svg" alt="Скачать ZIP"></a>
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3820700754"><img src=".github/img/b-orig.ru.svg" alt="Оригинальный мод"></a>
+  <a href="#mods"><img src=".github/img/b-todos.ru.svg" alt="Все моды LX"></a>
+</p>
+
 <div align="center">
 
 [English](README.md) · [Español](README.es.md) · **Русский**
 
-`Project Zomboid B42.21+` · [Изменения](CHANGELOG.md) · `CC0`
+`Project Zomboid B42.21+` · `CC0` · [Что нового](CHANGELOG.md)
 
 </div>
 
-# LX Living NPC: разделённый экран и геймпад
+# LX Living NPC Split-Screen + Gamepad
 
-Патч разделённого экрана (splitscreen, локальный кооператив) и геймпадов для [Living NPC](https://steamcommunity.com/sharedfiles/filedetails/?id=3820700754), Project Zomboid Build 42: от 2 до 4 игроков, один ПК, каждому свой геймпад.
+Патч разделённого экрана (splitscreen, локальный кооператив) и геймпада для [Living NPC](https://steamcommunity.com/sharedfiles/filedetails/?id=3820700754): от 2 до 4 игроков за одним ПК, у каждого свои спутники, семья, база и окна.
 
-Living NPC сделан для одного игрока с мышью. На разделённом экране всё относилось к первому игроку: окна, меню, имена и спутники. Здесь у каждого игрока всё своё.
+<table>
+  <tr>
+    <td width="33%" valign="top">У каждого свои спутники, семья и база.</td>
+    <td width="33%" valign="top">Каждое окно открывается на половине того, кто его вызвал.</td>
+    <td width="33%" valign="top">Всё с геймпада: разговоры, приказы, инвентарь и лечение.</td>
+  </tr>
+</table>
 
 > [!NOTE]
-> **Ранняя версия.** Пока проверена только вне игры, с 1, 2, 3 и 4 игроками. Если что-то сломается, напишите, в каком окне.
+> **Ранняя версия.** В самой игре ещё не проверена: только вне её, с движком Lua игры, для 1, 2, 3 и 4 игроков.
 
-## Что делает
+<h3><img src=".github/img/t-hace.ru.svg" alt="Что делает" width="100%"></h3>
 
-- **Ваши спутники — ваши.** Отряд, семья, база, работа, поездки и лечение относятся к тому, кто их вызвал.
-- **Окна на вашей части экрана.** У каждого игрока своё одновременно: ваше окно не закрывает чужое. Если окно больше вашей части, оно обрезается и двигается геймпадом.
-- **Имена, шкалы, реплики и просьбы о помощи** рисуются для каждого игрока, со своими спутниками.
+- **Ваши спутники принадлежат вам.** Отряд, семья, база, работа, поездки и лечение относятся к тому, кто их вызвал. В оригинале за всех отвечал первый игрок.
+- **Окна на вашей части экрана.** У каждого игрока своё одновременно: ваше окно не закрывает чужое. Если оно больше вашей части, оно обрезается и двигается геймпадом.
+- **Имена, шкалы, реплики и просьбы о помощи** рисуются для каждого игрока, со своими людьми. Оригинал отключал реплики и просьбы на разделённом экране.
 - **Всё работает с геймпада.** Разговоры, приказы, инвентарь, работа, поездки, лечение, списки, вкладки, ввод текста и перетаскивание.
-- **Разговор не останавливает игру**, если игроков двое или больше. Меняется в **Настройки → MODS**.
-- **Легче.** При 100 зомби рядом работа на каждый кадр снижается с 10 мс примерно до 0,5 мс по нашим замерам, а худший кадр — с более чем 10 мс примерно до 5 мс.
-- **Лечение работает в собственных играх.** Файл для сетевой игры загружался всегда и подменял систему здоровья, поэтому быстрая помощь, клиника, стирка бинтов и медики, лечащие игрока, ничего не делали.
-- **Файлы Living NPC не распространяются.** Они читаются из вашей копии и меняются в памяти. Если обновление изменит фрагмент, эта правка пропускается, а при запуске появляется сообщение.
+- **Разговор не останавливает игру**, если игроков двое или больше.
+- **Лечение, которое работает в ваших играх.** Файл для сетевой игры загружался всегда и перекрывал систему здоровья. Быстрая помощь, клиника, стирка бинтов и медики, лечащие игрока, ничего не делали, даже в одиночной игре.
+- **Легче.** При 100 зомби рядом и 4 спутниках то, что Living NPC тратит на каждый кадр, снизилось с 30 до примерно 10 мс на ПК, где это измеряли, вне игры.
+- **Файлы Living NPC не распространяются.** Они читаются из вашей копии и меняются в памяти. Если обновление изменит фрагмент, этот патч пропускается, а на экране появится предупреждение.
 
-## Геймпад
+<h3><img src=".github/img/t-mando.ru.svg" alt="С геймпада" width="100%"></h3>
 
 Откройте колесо жестов игры (<kbd>крестовина вниз</kbd>) и выберите **Living NPC**: люди рядом, те же окна, что у значков слева, и то, что перед вами.
 
@@ -34,34 +48,132 @@ Living NPC сделан для одного игрока с мышью. На р�
 |---|---|
 | <kbd>Крестовина</kbd> | Перейти к следующему элементу |
 | <kbd>Правый стик</kbd> | Свободно двигать указатель |
-| <kbd>A</kbd> | Выбрать; удерживать — перетаскивать |
+| <kbd>A</kbd> | Выбрать; удерживать, чтобы перетащить |
 | <kbd>B</kbd> | Назад или закрыть |
 | <kbd>X</kbd> | Меню (правый щелчок) |
 | <kbd>Y</kbd> | Выбрать несколько (Ctrl + щелчок) |
 | <kbd>LB</kbd> <kbd>RB</kbd> | Предыдущая и следующая вкладка |
 | <kbd>LT</kbd> <kbd>RT</kbd> | Прокрутка |
 
-Если вы погибли и у вас есть наследник, <kbd>Y</kbd> продолжает игру за него.
+Если вы погибли и у вас есть наследник, <kbd>Y</kbd> продолжает игру за него. Первый игрок может играть на клавиатуре и мыши или с геймпадом, остальным нужен геймпад.
 
-Первый игрок может играть на клавиатуре и мыши или с геймпадом, остальным нужен геймпад.
+<h3><img src=".github/img/t-instalar.ru.svg" alt="Установка" width="100%"></h3>
 
-## Установка
+**Требует:** [Living NPC](https://steamcommunity.com/sharedfiles/filedetails/?id=3820700754), [Bandits](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204), [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853).<br>
+**По желанию:** [LX Bandits Split-Screen Fix](https://github.com/litoxperaloca/LX_BanditsSplit).
 
-**Требуется:** [Living NPC](https://steamcommunity.com/sharedfiles/filedetails/?id=3820700754), [Bandits2](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204), [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853). Для двух и более игроков возьмите ещё [LX_BanditsSplit](https://github.com/litoxperaloca/LX_BanditsSplit): он делает то же для Bandits2.
+1. **Скачайте ZIP.** В Steam мода пока нет: [скачайте его здесь](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_Living_NPC/archive/refs/heads/main.zip), распакуйте и скопируйте папку к своим модам, как описано ниже. В Steam подпишитесь на [Living NPC](https://steamcommunity.com/sharedfiles/filedetails/?id=3820700754), [Bandits](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204) и [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853).
+2. **LX ставьте ниже.** В разделе **Mods** главного меню включите все, этот после Living NPC, Bandits и ZombieBuddy. В `mod.info` это уже указано. Достаточно включить один раз для всех игроков. У сохранений свой список модов: измените его и там.
+3. **Разрешите загрузку в ZombieBuddy.** В первый раз он может спросить, загрузить ли Java-часть Living NPC. Это нормально. У этого мода своей Java-части нет.
 
-1. Скопируйте папку в `C:\Users\<вы>\Zomboid\mods\` (Linux: `~/Zomboid/mods/`, macOS: `~/Library/Application Support/Zomboid/mods/`).
-2. В разделе **Mods** главного меню включите все моды и поставьте этот после Living NPC. У каждого сохранения свой список: измените и его.
+<details>
+<summary><b>Установка вручную</b></summary>
 
-Сделано для Living NPC 2.3.1. Своей Java-части нет.
+1. Скачайте [ZIP](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_Living_NPC/archive/refs/heads/main.zip) и распакуйте его.
+2. Переименуйте папку `LX_SPLITSCREEN_GAMEPAD_Living_NPC-main` в `LX_SPLITSCREEN_GAMEPAD_Living_NPC` и скопируйте её в папку модов:
+   - Windows: `C:\Users\<вы>\Zomboid\mods\`
+   - Linux: `~/Zomboid/mods/`
+   - macOS: `~/Library/Application Support/Zomboid/mods/`
+3. Должно получиться `...\Zomboid\mods\LX_SPLITSCREEN_GAMEPAD_Living_NPC\42\mod.info`. Запустите игру, откройте **Mods** и включите мод.
 
-## Известные ограничения
+</details>
 
-- При 3 или 4 игроках в 1280x720 каждая часть — 640x360. Большие окна целиком не помещаются: они обрезаются и прокручиваются. В 1920x1080 помещаются лучше.
+<h3><img src=".github/img/t-opciones.ru.svg" alt="Настройки" width="100%"></h3>
+
+В разделе **Настройки → МОДЫ → LX Living NPC**:
+
+- Ставят ли разговоры игру на паузу на разделённом экране. По умолчанию выключено.
+- Показывать ли под первыми окнами назначение кнопок. По умолчанию включено.
+
+### Примечания
+
+- Сделано для Living NPC 2.3.1 и Bandits 42.22.
+- Чтобы и бандиты учитывали всех игроков, добавьте [LX Bandits Split-Screen Fix](https://github.com/litoxperaloca/LX_BanditsSplit).
+
+### Ограничения
+
+- При 3 или 4 игроках в 1280x720 каждая часть экрана 640x360. Большие окна целиком не помещаются: они обрезаются и прокручиваются. В 1920x1080 помещаются лучше.
 - Быстрому колесу разговора нужно 400 пикселей в высоту. Если их меньше, те же пункты открываются обычным меню.
 - Один общий обед одновременно, кто бы его ни созвал.
-- Оригинал есть только на английском и корейском.
-- Сетевая игра не проверена.
+- Living NPC есть только на английском и корейском.
+- Не проверено в сетевой игре и вместе с дополнениями Living NPC (Appearance Lab, Rehabilitation, Tactical Command).
 
-## Лицензия
+<a name="mods"></a>
 
-CC0 1.0, общественное достояние. Living NPC принадлежит его авторам: спросите их, прежде чем использовать их файлы.
+<h3><img src=".github/img/t-suite.ru.svg" alt="Ещё моды для двоих" width="100%"></h3>
+
+**Моды спрашивают, кто «игрок». Всегда отвечает первый.** Разделённый экран — режим с наибольшим числом ошибок в стабильной B42, а лучшие моды рассчитаны на одного игрока или на онлайн. С геймпадом ещё хуже: новое прицеливание не даёт даже выстрелить в лежащего зомби. Моды LX закрывают этот разрыв. Каждый работает отдельно: ставьте только то, что нужно.
+
+<p align="center">
+<a href="https://github.com/litoxperaloca/LX_SplitAim"><img src=".github/img/m-split-aim.jpg" alt="Split Aim. Снова попадайте по тому, кто ползёт у ваших ног." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_BanditsSplit"><img src=".github/img/m-bandits-split.jpg" alt="Bandits Split. Бандиты наконец знают, что вас двое." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_Extraction_mode_Splitscreen_gamepad"><img src=".github/img/m-extraction.jpg" alt="Extraction Mode. Вошли вдвоём. Вышли вдвоём." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_TaxiDriver"><img src=".github/img/m-taxi-driver.jpg" alt="Taxi Driver. Такси посреди апокалипсиса." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_JUAN_DE_LOS_MUERTOS"><img src=".github/img/m-juan-de-los-muertos.jpg" alt="Juan de los Muertos. Убиваем ваших близких. Чем могу помочь?" width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_ALifeSplit"><img src=".github/img/m-a-life-split.jpg" alt="A-Life Split. NPC видят вас обоих. И действуют соответственно." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_CoopFixes"><img src=".github/img/m-coop-fixes.jpg" alt="Co-op Fixes. Этот мод ставьте первым." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_HeliPackSplit"><img src=".github/img/m-heli-pack.jpg" alt="Heli Pack Split. Второй игрок тоже летает." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE"><img src=".github/img/m-joyride.jpg" alt="Joyride Split. Один ведёт. Другой стреляет с крыши." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING"><img src=".github/img/m-quick-build.jpg" alt="Quick Build. Стройте без гигантского окна." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE"><img src=".github/img/m-starter-kit.jpg" alt="Starter Kit. Дробовик, мачете и рюкзак с первой минуты." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_SKILLS_IMPROVE"><img src=".github/img/m-skills-boost.jpg" alt="Skills Boost. Начните с боя, а не с прокачки." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_NextGenNPCSplit"><img src=".github/img/m-nextgen-npc.jpg" alt="NextGen NPC Split. Эми готовит на вас обоих." width="15%"></a>
+<img src=".github/img/m-living-npc-aca.jpg" alt="Living NPC Split. Две семьи. Один экран." width="15%">
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend"><img src=".github/img/m-revive-friend.jpg" alt="Revive Friend Split. Одна кнопка, чтобы поднять друга." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo"><img src=".github/img/m-yo-te-llevo.jpg" alt="Yo Te Llevo Split. Рана в ноге? Забирайся на плечо." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL"><img src=".github/img/m-last-hospital.jpg" alt="Last Hospital Split. Одна история на двоих." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_TheodoreSplit"><img src=".github/img/m-theodore.jpg" alt="Theodore Split. Ваш сын наконец видит вас обоих." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_NPCBasesSplit"><img src=".github/img/m-npc-bases.jpg" alt="NPC Bases Split. Карта заселяется, пока вы путешествуете." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_HydeCoSplit"><img src=".github/img/m-underground.jpg" alt="Knox Underground Split. Спускайтесь вдвоём. У каждого своя маска." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_TEXTURE_OPTIMIZER"><img src=".github/img/m-texture-optimizer.jpg" alt="Texture Optimizer. Появилась машина, а экран не замер." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_GunworksSplit"><img src=".github/img/m-gunworks.jpg" alt="Gunworks Split. Граната падает туда, куда вы целитесь." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_LifestyleSplit"><img src=".github/img/m-lifestyle.jpg" alt="Lifestyle Split. Танцуйте вместе. Мир уже кончился." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_RasBodySplit"><img src=".github/img/m-ras-body.jpg" alt="ra’s Body Split. Второй игрок вернётся таким, каким вы его оставили." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_BetterPerformanceOnLowPCs"><img src=".github/img/m-low-pc.jpg" alt="Better Performance. Пусть гора трупов не тормозит игру." width="15%"></a>
+</p>
+
+<details>
+<summary><b>Что делает каждый</b></summary>
+
+- [LX Split Aim](https://github.com/litoxperaloca/LX_SplitAim). Снова попадайте по тому, кто ползёт у ваших ног.
+- [LX Bandits Split-Screen Fix](https://github.com/litoxperaloca/LX_BanditsSplit). Бандиты наконец знают, что вас двое.
+- [LX Extraction Mode Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_Extraction_mode_Splitscreen_gamepad). Вошли вдвоём. Вышли вдвоём.
+- [LX Taxi Driver](https://github.com/litoxperaloca/LX_TaxiDriver). Такси посреди апокалипсиса.
+- [LX Juan de los Muertos](https://github.com/litoxperaloca/LX_JUAN_DE_LOS_MUERTOS). Убиваем ваших близких. Чем могу помочь?
+- [LX A-Life Split-Screen Fix](https://github.com/litoxperaloca/LX_ALifeSplit). NPC видят вас обоих. И действуют соответственно.
+- [LX Coop Fixes](https://github.com/litoxperaloca/LX_CoopFixes). Этот мод ставьте первым.
+- [LX Heli Pack Split-Screen Fix](https://github.com/litoxperaloca/LX_HeliPackSplit). Второй игрок тоже летает.
+- [LX Joyride Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE). Один ведёт. Другой стреляет с крыши.
+- [LX Split-Screen Quick Build](https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING). Стройте без гигантского окна.
+- [LX Split-Screen Welcome Package](https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE). Дробовик, мачете и рюкзак с первой минуты.
+- [LX Split-Screen Skills Boost](https://github.com/litoxperaloca/LX_SPLITSCREEN_SKILLS_IMPROVE). Начните с боя, а не с прокачки.
+- [LX NextGen NPC Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_NextGenNPCSplit). Эми готовит на вас обоих.
+- [LX Revive Friend Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend). Одна кнопка, чтобы поднять друга.
+- [LX Yo Te Llevo Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo). Рана в ноге? Забирайся на плечо.
+- [LX Last Hospital Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL). Одна история на двоих.
+- [LX Theodore Split-Screen Fix](https://github.com/litoxperaloca/LX_TheodoreSplit). Ваш сын наконец видит вас обоих.
+- [LX NPC Bases Split-Screen Fix](https://github.com/litoxperaloca/LX_NPCBasesSplit). Карта заселяется, пока вы путешествуете.
+- [LX HydeCo Underground Split-Screen Fix](https://github.com/litoxperaloca/LX_HydeCoSplit). Спускайтесь вдвоём. У каждого своя маска.
+- [LX Split-Screen Texture Optimizer](https://github.com/litoxperaloca/LX_SPLITSCREEN_TEXTURE_OPTIMIZER). Появилась машина, а экран не замер.
+- [LX Gunworks Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_GunworksSplit). Граната падает туда, куда вы целитесь.
+- [LX Lifestyle Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_LifestyleSplit). Танцуйте вместе. Мир уже кончился.
+- [LX ra's Body Mod Split-Screen Fix](https://github.com/litoxperaloca/LX_RasBodySplit). Второй игрок вернётся таким, каким вы его оставили.
+- [LX Better Performance on Low PCs](https://github.com/litoxperaloca/LX_BetterPerformanceOnLowPCs). Пусть гора трупов не тормозит игру.
+
+</details>
+
+Нашли ошибку? [Напишите здесь](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_Living_NPC/issues) и приложите конец файла `console.txt`.
+
+Если эти моды починили ваш кооп, можете угостить меня кофе.
+
+<a href="https://ko-fi.com/T2O829VMQJ"><img src=".github/img/b-cafe.ru.svg" alt="Угостить кофе"></a>
+
+### Благодарности
+
+[Living NPC](https://steamcommunity.com/sharedfiles/filedetails/?id=3820700754) принадлежит его авторам. Патч не содержит их файлов и без них не работает: подпишитесь на оригинал и проголосуйте за него там.
+
+### Лицензия
+
+**CC0 1.0 Universal**, общественное достояние. Делайте что угодно: копируйте, меняйте, добавляйте в сборки, публикуйте, продавайте. Разрешение и указание автора не нужны, но всегда приятны. См. [`LICENSE`](LICENSE).
+
+<p align="center"><sub>Моды сделал <a href="https://github.com/litoxperaloca">litoxperaloca</a>, без связи с The Indie Stone. Project Zomboid принадлежит им, а каждый оригинальный мод — его автору.</sub></p>

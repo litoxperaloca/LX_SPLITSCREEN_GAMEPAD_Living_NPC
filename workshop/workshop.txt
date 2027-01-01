@@ -11,12 +11,12 @@ description=[*][b]Your companions are yours[/b] - Crew, family, base, work, trip
 description=[*][b]Windows on your own part[/b] - One per player at the same time. If it is bigger than your part, it is trimmed and you move it with the controller.
 description=[*][b]Everything with a controller[/b] - Gesture wheel (D-pad down) → Living NPC. Talk, orders, inventory, work, healing, typing and dragging.
 description=[*][b]Names, gauges and dialogue for each player[/b] - With their own companions.
-description=[*][b]Lighter[/b] - With 100 zombies around, the work on every frame drops from 10 ms to about 0.5 ms in our measurements.
+description=[*][b]Lighter[/b] - With 100 zombies around, what Living NPC spends on every frame drops to about a third.
 description=[*][b]Healing works in your own games[/b] - Quick treatment, the clinic and medics did nothing outside online play.
 description=[/list]
 description=[b]Early version:[/b] tested outside the game so far. If something breaks, tell me in which window. Online play is not tested.
 description=[b]Requires:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3820700754]Living NPC[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204]Bandits2[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy[/url]. With two or more players, LX Bandits Split-Screen Fix is recommended.
-description=Nothing of Living NPC is redistributed: its files are read from your installed copy and patched in memory.
+description=No Living NPC file is redistributed: they are read from your installed copy and patched in memory.
 description=[b]License:[/b] CC0 1.0 - public domain. [b]Full details:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_Living_NPC]GitHub[/url]
 description=
 description=[hr][/hr]
@@ -30,12 +30,12 @@ description=[*][b]Tus compañeros son tuyos[/b] - Grupo, familia, base, trabajos
 description=[*][b]Las ventanas, en tu parte[/b] - Una por jugador a la vez. Si es más grande que tu parte, se recorta y la corrés con el mando.
 description=[*][b]Todo con el mando[/b] - Rueda de gestos (cruceta abajo) → Living NPC. Hablar, órdenes, inventario, trabajo, curaciones, escribir y arrastrar.
 description=[*][b]Nombres, medidores y diálogos para cada jugador[/b] - Con sus compañeros.
-description=[*][b]Más liviano[/b] - Con 100 zombis cerca, el trabajo por cuadro baja de 10 ms a unos 0,5 ms en nuestras mediciones.
+description=[*][b]Más liviano[/b] - Con 100 zombis cerca, lo que Living NPC gasta en cada cuadro baja a un tercio.
 description=[*][b]Las curaciones funcionan en partidas propias[/b] - La curación rápida, la clínica y los médicos no hacían nada fuera del juego en red.
 description=[/list]
 description=[b]Versión temprana:[/b] por ahora probada fuera del juego. Si algo falla, contame en qué ventana. El juego por red no está probado.
 description=[b]Requiere:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3820700754]Living NPC[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204]Bandits2[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy[/url]. Con dos o más jugadores se recomienda LX Bandits Split-Screen Fix.
-description=No se redistribuye nada de Living NPC: sus archivos se leen de tu copia instalada y se parchean en memoria.
+description=No se redistribuye ningún archivo de Living NPC: se leen de tu copia instalada y se parchean en memoria.
 description=[b]Licencia:[/b] CC0 1.0 - dominio público. [b]Detalle completo:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_Living_NPC]GitHub[/url]
 description=
 description=[hr][/hr]
@@ -49,7 +49,7 @@ description=[*][b]Ваши спутники — ваши[/b] - Отряд, се�
 description=[*][b]Окна на вашей части экрана[/b] - У каждого игрока своё одновременно.
 description=[*][b]Всё с геймпада[/b] - Колесо жестов (крестовина вниз) → Living NPC.
 description=[*][b]Имена, шкалы и реплики для каждого[/b] - Со своими спутниками.
-description=[*][b]Легче[/b] - При 100 зомби рядом работа на кадр снижается с 10 мс примерно до 0,5 мс по нашим замерам.
+description=[*][b]Легче[/b] - При 100 зомби рядом Living NPC тратит на кадр примерно втрое меньше времени.
 description=[*][b]Лечение работает в собственных играх[/b] - Быстрая помощь, клиника и медики ничего не делали вне сетевой игры.
 description=[/list]
 description=[b]Ранняя версия:[/b] проверена пока только вне игры. Сетевая игра не проверена.

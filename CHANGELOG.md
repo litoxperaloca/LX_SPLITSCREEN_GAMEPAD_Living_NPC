@@ -17,7 +17,7 @@ Primera versión, sobre Living NPC 2.3.1 y Bandits2 42.22. Probada fuera del jue
 - **Al morir, Y sigue la partida con tu heredero.** Antes solo se podía con el mouse.
 
 ### Rendimiento
-- Con 100 zombis comunes cerca, el trabajo por cuadro baja de 10 ms a unos 0,5 ms: los 43 enganches que corrían para cada zombi ahora son uno, que solo atiende a los compañeros.
+- Con 100 zombis cerca y 4 compañeros, lo que Living NPC gasta en cada cuadro baja de 30 a unos 10 ms en la PC donde se midió, fuera del juego. Los 43 enganches que corrían para cada zombi ahora son uno, que solo atiende a los compañeros.
 - Las 130 tareas por cuadro se reparten: el peor cuadro medido baja de más de 10 ms a unos 5 ms.
 
 ### Errores del original que se corrigen
