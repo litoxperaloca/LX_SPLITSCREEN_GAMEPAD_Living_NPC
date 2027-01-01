@@ -1,0 +1,15 @@
+{
+    "UI_LXLN_name": "LX Living NPC Split-Screen + Gamepad",
+    "UI_LXLN_pause": "Conversations pause the game in split-screen",
+    "UI_LXLN_pause_tip": "Living NPC stops the game while you talk to someone. With two or more players that would stop everyone, so it is off. With one player it always works as in the original.",
+    "UI_LXLN_hints": "Show what each gamepad button does",
+    "UI_LXLN_hints_tip": "A short strip under the first windows each player opens.",
+    "UI_LXLN_hint_a": "Choose",
+    "UI_LXLN_hint_b": "Back",
+    "UI_LXLN_hint_x": "Options",
+    "UI_LXLN_hint_tabs": "Tabs",
+    "UI_LXLN_hint_scroll": "Scroll",
+    "UI_LXLN_others": "Someone else nearby",
+    "UI_LXLN_place": "What is in front of me",
+    "UI_LXLN_more": "More"
+}

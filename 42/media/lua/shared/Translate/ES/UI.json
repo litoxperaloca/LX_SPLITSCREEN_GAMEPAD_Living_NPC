@@ -1,0 +1,15 @@
+{
+    "UI_LXLN_name": "LX Living NPC: pantalla dividida y mandos",
+    "UI_LXLN_pause": "Las conversaciones paran el juego en pantalla dividida",
+    "UI_LXLN_pause_tip": "Living NPC para el juego mientras hablás con alguien. Con dos o más jugadores eso frenaría a todos, así que viene apagado. Con un solo jugador funciona siempre como en el original.",
+    "UI_LXLN_hints": "Mostrar qué hace cada botón del mando",
+    "UI_LXLN_hints_tip": "Una tira corta debajo de las primeras ventanas que abre cada jugador.",
+    "UI_LXLN_hint_a": "Elegir",
+    "UI_LXLN_hint_b": "Volver",
+    "UI_LXLN_hint_x": "Opciones",
+    "UI_LXLN_hint_tabs": "Solapas",
+    "UI_LXLN_hint_scroll": "Bajar",
+    "UI_LXLN_others": "Otra persona cerca",
+    "UI_LXLN_place": "Lo que tengo enfrente",
+    "UI_LXLN_more": "Más"
+}

@@ -1,0 +1,15 @@
+name=LX Living NPC Split-Screen + Gamepad [B42]
+id=LX_SPLITSCREEN_GAMEPAD_Living_NPC
+author=litoxperaloca
+description=[EN] Living NPC for 2 to 4 players on one PC. Each player has their own companions, family, base and windows, on their own part of the screen, and everything works with a controller: talk, give orders, inventory, work, trips, healing. The game also runs lighter: with 100 zombies around, what Living NPC did on every frame drops to about a twentieth. It fixes healing in your own games, where quick treatment, the clinic and medics did not work. Nothing of Living NPC is redistributed: its files are read from your installed copy and patched in memory. If an update changes a snippet, that patch is skipped and you are told on screen. Requires Living NPC, Bandits2 and ZombieBuddy.
+description=<LINE>
+description=[ES] Living NPC para 2 a 4 jugadores en la misma PC. Cada uno tiene sus compañeros, su familia, su base y sus ventanas, en su parte de la pantalla, y todo se maneja con el mando: hablar, dar órdenes, inventario, trabajo, viajes, curaciones. Además el juego anda más liviano: con 100 zombis cerca, lo que Living NPC hacía en cada cuadro baja a un veinteavo. Y arregla las curaciones en partidas propias, donde la curación rápida, la clínica y los médicos no funcionaban. No se redistribuye nada de Living NPC: sus archivos se leen de tu copia instalada y se parchean en memoria. Si una actualización cambia un fragmento, ese parche se omite y se avisa en pantalla. Requiere Living NPC, Bandits2 y ZombieBuddy.
+description=<LINE>
+description=[RU] Living NPC для 2–4 игроков за одним ПК. У каждого свои спутники, семья, база и окна на своей части экрана, и всё работает с геймпада: разговоры, приказы, инвентарь, работа, поездки, лечение. Игра идёт легче: при 100 зомби рядом то, что Living NPC делал каждый кадр, занимает примерно в двадцать раз меньше времени. Исправлено лечение в собственных играх, где быстрая помощь, клиника и медики не работали. Файлы Living NPC не распространяются: они читаются из вашей копии и меняются в памяти. Если обновление изменит фрагмент, эта правка пропускается, а на экране появляется сообщение. Требуются Living NPC, Bandits2 и ZombieBuddy.
+modversion=0.1.0
+versionMin=42.21
+poster=poster.png
+icon=icon.png
+url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_Living_NPC
+require=\LivingNPC,\Bandits2,\ZombieBuddy
+loadModAfter=\ZombieBuddy,\Bandits2,\LX_BanditsSplit,\LivingNPC

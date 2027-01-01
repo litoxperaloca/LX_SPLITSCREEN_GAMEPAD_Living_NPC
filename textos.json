@@ -1,0 +1,15 @@
+{
+  "UI_LXLN_name": { "EN": "LX Living NPC Split-Screen + Gamepad", "ES": "LX Living NPC: pantalla dividida y mandos", "RU": "LX Living NPC: разделённый экран и геймпад" },
+  "UI_LXLN_pause": { "EN": "Conversations pause the game in split-screen", "ES": "Las conversaciones paran el juego en pantalla dividida", "RU": "Разговоры ставят игру на паузу на разделённом экране" },
+  "UI_LXLN_pause_tip": { "EN": "Living NPC stops the game while you talk to someone. With two or more players that would stop everyone, so it is off. With one player it always works as in the original.", "ES": "Living NPC para el juego mientras hablás con alguien. Con dos o más jugadores eso frenaría a todos, así que viene apagado. Con un solo jugador funciona siempre como en el original.", "RU": "Living NPC останавливает игру во время разговора. При двух и более игроках это остановило бы всех, поэтому выключено. С одним игроком всё работает как в оригинале." },
+  "UI_LXLN_hints": { "EN": "Show what each gamepad button does", "ES": "Mostrar qué hace cada botón del mando", "RU": "Показывать назначение кнопок геймпада" },
+  "UI_LXLN_hints_tip": { "EN": "A short strip under the first windows each player opens.", "ES": "Una tira corta debajo de las primeras ventanas que abre cada jugador.", "RU": "Короткая подсказка под первыми окнами, которые открывает каждый игрок." },
+  "UI_LXLN_hint_a": { "EN": "Choose", "ES": "Elegir", "RU": "Выбрать" },
+  "UI_LXLN_hint_b": { "EN": "Back", "ES": "Volver", "RU": "Назад" },
+  "UI_LXLN_hint_x": { "EN": "Options", "ES": "Opciones", "RU": "Меню" },
+  "UI_LXLN_hint_tabs": { "EN": "Tabs", "ES": "Solapas", "RU": "Вкладки" },
+  "UI_LXLN_hint_scroll": { "EN": "Scroll", "ES": "Bajar", "RU": "Листать" },
+  "UI_LXLN_others": { "EN": "Someone else nearby", "ES": "Otra persona cerca", "RU": "Кто-то ещё рядом" },
+  "UI_LXLN_place": { "EN": "What is in front of me", "ES": "Lo que tengo enfrente", "RU": "То, что передо мной" },
+  "UI_LXLN_more": { "EN": "More", "ES": "Más", "RU": "Ещё" }
+}
